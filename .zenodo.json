@@ -1,0 +1,16 @@
+{
+  "title": "FORM-20574: Disproof of Problem 16 (Bourgain–Rosenthal / Martínez-Abejón–Odell–Popov)",
+  "description": "Status: SOLVED_PART (Complete disproof of Problem 16 in the 21-problem survey Some open problems on the classical function space $L\\sb 1$ by A. Martínez-Abejón, E. Odell, and M. M. Popov, Matematychni Studii, Vol. 24, No. 2, pp. 173–191, 2005).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "FORM-20574: Disproof of Problem 16 (Bourgain–Rosenthal / Martínez-Abejón–Odell–Popov)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/l1-problem16-semi-embedding-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"

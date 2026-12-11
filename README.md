@@ -2,6 +2,7 @@
 
 [![unsolved-science PR #4882](https://img.shields.io/badge/unsolved--science-PR%20%234882-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4882)
 [![Lean 4 v4.36.0](https://img.shields.io/badge/Lean%204-v4.36.0%20(Init--only)-brightgreen)](Problem16Counterexample.lean)
+[![Verify Lean 4](https://github.com/sntntHb/l1-problem16-semi-embedding-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/l1-problem16-semi-embedding-lean4/actions/workflows/verify.yml)
 
 **Status:** `SOLVED_PART` (Complete disproof of Problem 16 in the 21-problem survey Some open problems on the classical function space $L\sb 1$ by A. Martínez-Abejón, E. Odell, and M. M. Popov, *Matematychni Studii*, Vol. 24, No. 2, pp. 173–191, 2005).
 
